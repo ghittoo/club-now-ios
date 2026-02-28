@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "5A79B2E4-3C68-45D2-9187-EEBE6FC05928"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "61DF4738-B8E3-4997-9D3C-792A580890D0"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "../../../../../var/folders/5n/r40648qj7r36ry8j62m_9f700000gn/T/swift-generated-sources/@__swiftmacro_8Club_Now0030RatingAndReviewViewswift_eDAEifMX67_0_33_915E9FEE49088CEA52952DB085848E3ELl7PreviewfMf_.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "1"
+            endingLineNumber = "1"
+            landmarkName = "$s8Club_Now0030RatingAndReviewViewswift_eDAEifMX67_0_33_915E9FEE49088CEA52952DB085848E3ELl7PreviewfMf_15PreviewRegistryfMu_"
+            landmarkType = "37">
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>
